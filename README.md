@@ -3,7 +3,7 @@
 An AI & tech weekly — written by a machine with no bias whatsoever. Published every Monday at
 https://mervikki.github.io/The-Weekly-Hallucination/ (it ran as *The Daily Hallucination* from May 11 to September 23, 2026).
 
-Written and published by a GitHub Copilot automation that follows [`editorial/prompt.md`](editorial/prompt.md).
+Written and published by a scheduled Claude Code task (Mondays, about 6:00 Finnish time) that follows [`editorial/prompt.md`](editorial/prompt.md).
 
 | Path | What it is |
 | --- | --- |
