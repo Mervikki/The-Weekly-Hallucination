@@ -16,9 +16,10 @@ to it. The routine may only update dates, and only from the event's official pag
 9. Microsoft Ignite — usually mid-November (the main keynote, by Microsoft's CEO)
 
 ## Upcoming (confirmed dates only)
-- 2026-11-30–12-04 — AWS re:Invent 2026, Las Vegas; CEO Matt Garman's main keynote is December 1, 08:30–10:30, per the [official keynotes page](https://aws.amazon.com/events/reinvent/sessions/keynotes/).
+- None of the listed events is expected before February 2027 (next likely: Nvidia GTC, usually March). Confirm GTC 2027's keynote date from Nvidia's official page once it is reachable; the 2026-12-07 run could not open it.
 
 ## Past
+- 2026-12-01 (Tue) — AWS re:Invent 2026, Las Vegas (Nov 30–Dec 4); Matt Garman's main keynote, per the [official keynotes page](https://aws.amazon.com/events/reinvent/sessions/keynotes/) → special issue 142 (2026-12-07)
 - 2026-11-17 (Tue) — Microsoft Ignite 2026, San Francisco (Nov 17–20); Satya Nadella's opening keynote, per the [official event page](https://ignite.microsoft.com/en-US/home) → special issue 140 (2026-11-23, reissued at the publisher's request after the event was added to the list)
 - May–June 2026 — Code with Claude, Google I/O (May 19–20), Microsoft Build → covered in the daily issues
 - 2026-09-23 (Wed) — Meta Connect 2026, Menlo Park; keynote 16:00 PT → special issue 138-A (2026-09-28, backfilled)
