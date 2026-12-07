@@ -1134,3 +1134,13 @@ Reverses a ratchet-drift over issues ~46–53 (each day over-wrote, the next cop
 - **MAXXBENCH (138 short).** Modified DeepSWE tasks split near-tied models; code repo created Nov 7, research page dated Oct 20. Watch replication and generalisation.
 - **TEXAS DATA CENTRES (138 short).** Governor-elect Hinojosa backed a moratorium; watch actual policy, the existing permit pause and the grid audit.
 - COLD BUT LIVE, revive only on a new fact: Haiku 4.5 is still Active after its Oct 15 floor; Opus 4.5's floor is Nov 24.
+
+## Archived 7 Dec 2026 (issue 142) — superseded corrections candidates and notebook
+- Corrections candidate, Issue 138: OpenAI, Anthropic and Unlap results are the authors' own tests; the IPO's provisional figures were superseded by the completed offering.
+- Corrections candidate, Backfills 138-A–E: device and model performance figures largely vendor claims; SEC filing blocked; Step 5's earliest public availability unverified. Sonnet 5.5 cache reads were $0.20 at its Sep 28 launch and fell to $0.10 on Oct 7.
+- Notebook, Issue 137 (Oct 26): five items and one timeline; OpenAI's primary incident report corrected several details in the research brief.
+- Notebook, Issue 141 detail: left out as unverified — Cloudflare Nov 26 incident, Character.AI auction outcome, governors-on-preemption, OpenAI Chat/Work merge, late-Nov open-weight releases.
+- **Issue 137:** the incident chart measures the 2.5h kill from the monitor flag (report says only 'later'); Duet/Muse via TechCrunch only.
+- 138-A–E backfills: hardware weight, permissions, discovery delay, evidence versus findings, and token price versus licence terms; do not repeat these spines in the next issue.
+- 138 HANDOFF opener → distinguish source from summary and exploit from patch → ask what the next person can actually verify.
+- 137 DATE-GAP opener (incident 20 Sep, read 23 Oct) → WHERE-THE-POLICY-WAS-DISCLOSED spine (incident report vs general engineering post) → AGENT-THAT-STOPPED-WHEN-TOLD close. Credit kept to one clause.
