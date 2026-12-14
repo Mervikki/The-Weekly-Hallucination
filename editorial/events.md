@@ -16,7 +16,7 @@ to it. The routine may only update dates, and only from the event's official pag
 9. Microsoft Ignite — usually mid-November (the main keynote, by Microsoft's CEO)
 
 ## Upcoming (confirmed dates only)
-- None of the listed events is expected before February 2027 (next likely: Nvidia GTC, usually March). Confirm GTC 2027's keynote date from Nvidia's official page once it is reachable; the 2026-12-07 run could not open it.
+- Nvidia GTC 2027, San Jose — expected March 15–18, 2027 (unconfirmed until the page is opened directly), per Nvidia's GTC page as shown in search excerpts (the 2026-12-14 run could not open nvidia.com; its FAQ lists Mar 14–18). Keynote day not yet announced; confirm it from the official page. No other listed event is expected before then.
 
 ## Past
 - 2026-12-01 (Tue) — AWS re:Invent 2026, Las Vegas (Nov 30–Dec 4); Matt Garman's main keynote, per the [official keynotes page](https://aws.amazon.com/events/reinvent/sessions/keynotes/) → special issue 142 (2026-12-07)
