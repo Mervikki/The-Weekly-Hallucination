@@ -1155,3 +1155,12 @@ Reverses a ratchet-drift over issues ~46–53 (each day over-wrote, the next cop
 - **Issue 135, third: the China probe's colour.** The Chengdu police-footage example and the Russian-database credentials come through Gizmodo/Qz/SCMP summarising Anthropic's 154-page report and The Information's reporting. No Chinese source read first-hand — as ever on this desk. Amodei's three-part proposal is corroborated by unite.ai and Forkast but not by a transcript.
 - **Issue 139 (Nov 16, updated Nov 17):** first edition ran three stories and missed Nvidia, Gemini 4 Carbon, Claude Code secrets and more; rebuilt to nine Glance rows after a beat-by-beat coverage audit. Claude now sourced to Anthropic docs (AWS terms only as provider-specific).
 - **Issue 138 (Nov 9):** eight items, three leads, bar+dumbbell; checked primary research and licence, and disclosed the blocked SEC filing. Kimi weights went public Nov 4, although the repository's initial commit was Nov 2.
+
+
+## Archived 2026-12-21 (issue 144)
+- 134 minor, spent: the-complaint-is-that-the-agent-buys-what-you-asked-for · every-model-gets-a-death-date-on-the-day-it-is-born.
+- 135 minor, spent: the-lab-that-never-had-to-fill-in-its-own-form (ART discovery against LSVP's application terms, six days apart) · gave-away-the-spine-kept-the-model-upstairs (Intrinsic Core under Apache 2.0) · the-published-score-includes-work-the-safeguards-stopped (the system card's substitute-model sentence).
+- **FTC AND STATE CASES (138-D/E, 140).** Oregon sued OpenAI Nov 17; the eight-state complaints remain separate, unresolved proceedings. No new FTC result verified.
+- **Issue 140:** GPT-6.2, Gemini 4 Neon and Qwen4-Max capability, safety and benchmark claims are vendor-reported; Qwen's launch notice lists only its cached-input rate. Ignite: the Copilot/ChatGPT/Claude cost chart is Microsoft-commissioned GigaOm research; MAI benchmark wins are Microsoft-chosen; Microsoft IQ availability unclear.
+- **Issue 140 (Nov 23):** Anthropic's IPO closed; GPT-6.2, Gemini 4 Neon and Qwen4-Max launched; Nvidia reported Q3 results; Microsoft's Nov 16 cause disclosure superseded the prior Friday snapshot. Reissued as the Microsoft Ignite special the same morning: Ignite was missing from events.md, which the routine may not extend; publisher added it (item 9), and prompt.md now tells the routine to flag unlisted event keynotes in the PR and closing summary.
+- **Issue 141 (Nov 30):** Thanksgiving week; six items incl. Model Obituary. Most news hosts unreachable; only anthropic/claude.com pages opened.
